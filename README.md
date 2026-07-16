@@ -1,16 +1,74 @@
-## Hi there 👋
+# Hi 👋, I'm Himanshu Kapoor
 
-<!--
-**HimanshuKapoor14/HimanshuKapoor14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I am a BCA student passionate about Data Analytics. I enjoy working with data, finding insights, and building projects using Python, SQL, Excel, and Power BI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Skills
+
+- Python
+- SQL
+- Microsoft Excel
+- Pandas
+- NumPy
+- Power BI
+- Matplotlib
+- Data Cleaning
+- Data Visualization
+- Exploratory Data Analysis (EDA)
+
+---
+
+## Tools
+
+- VS Code
+- Git
+- GitHub
+- Power BI
+- Microsoft Excel
+
+---
+
+## Featured Project
+
+### IBM HR Employee Attrition Analysis
+
+This project analyzes employee attrition using the IBM HR Analytics dataset.
+
+### Key Analysis
+
+- Employee Attrition Analysis
+- Department-wise Attrition
+- Overtime Analysis
+- Job Role Analysis
+- Age Group Analysis
+- Job Satisfaction Analysis
+- Correlation Heatmap
+
+### Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+
+---
+
+## Currently Learning
+
+- Advanced SQL
+- Power BI
+- Statistics
+- Data Visualization
+
+---
+
+## Contact
+
+📧 Email: kapoorh481@gmail.com
+
+🔗 LinkedIn: https://www.linkedin.com/in/himanshu-kapoor-368412313?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+
+🌍 GitHub: https://github.com/HimanshuKapoor14
